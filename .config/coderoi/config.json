@@ -1,0 +1,5 @@
+{
+  "apiBaseUrl": "https://stg.api.coderoi.com",
+  "agentsApiBaseUrl": "https://stage.agents-api.coderoi.com",
+  "harnessKind": "codex"
+}
